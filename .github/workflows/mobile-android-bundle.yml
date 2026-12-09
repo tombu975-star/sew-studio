@@ -52,7 +52,7 @@ jobs:
           bundle=android/app/build/outputs/bundle/release/app-release.aab
           jarsigner -keystore "$keyfile" -storepass:env STORE_PASSWORD -keypass:env KEY_PASSWORD -signedjar Sewsiness-release.aab "$bundle" "$KEY_ALIAS"
           jarsigner -verify Sewsiness-release.aab
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         with:
           name: Sewsiness-Android-release
           path: mobile/Sewsiness-release.aab
