@@ -81,7 +81,7 @@ jobs:
           cp android/app/build/outputs/apk/debug/app-debug.apk apk-output/Sewsiness-testing.apk
           cd apk-output
           sha256sum Sewsiness-testing.apk > SHA256SUMS
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         if: matrix.platform == 'android'
         with:
           name: Sewsiness-Android-testing
