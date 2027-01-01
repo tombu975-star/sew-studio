@@ -20,7 +20,7 @@ jobs:
           gh run download 48441861889 --name nextauth-removal-candidate --dir /tmp/security-candidate
           git diff --exit-code a359a4d60f08d5e8680a115f340f97275356e1c9 HEAD -- package.json package-lock.json
           cp /tmp/security-candidate/package.json /tmp/security-candidate/package-lock.json .
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@v7
         with:
           node-version: '22'
       - run: npm ci
